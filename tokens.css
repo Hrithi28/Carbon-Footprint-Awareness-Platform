@@ -1,0 +1,74 @@
+/* css/tokens.css — Design tokens / CSS custom properties */
+:root {
+  /* ── Colour Palette ── */
+  --forest:      #1a3a2a;
+  --forest-deep: #0f2318;
+  --forest-mid:  #2a5040;
+  --sage:        #7fb069;
+  --sage-light:  #a8d08d;
+  --sage-pale:   rgba(127,176,105,0.12);
+  --offwhite:    #f5f0e8;
+  --offwhite-dim:#ede8df;
+  --earth:       #8b5e3c;
+  --amber:       #e8a838;
+  --amber-pale:  rgba(232,168,56,0.12);
+  --red:         #d64e4e;
+  --red-pale:    rgba(214,78,78,0.1);
+  --surface:     #ffffff;
+  --border:      #d8e4d0;
+  --muted:       #6b7c6e;
+  --text:        #1a2e1e;
+  --text-light:  rgba(26,46,30,0.55);
+
+  /* ── Typography ── */
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body:    'Inter', sans-serif;
+
+  --text-xs:   0.72rem;
+  --text-sm:   0.83rem;
+  --text-base: 0.9rem;
+  --text-md:   1rem;
+  --text-lg:   1.15rem;
+  --text-xl:   1.4rem;
+  --text-2xl:  1.8rem;
+  --text-3xl:  2.4rem;
+  --text-4xl:  3.2rem;
+
+  /* ── Spacing ── */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* ── Radii ── */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* ── Shadows ── */
+  --shadow-sm: 0 1px 4px rgba(26,58,42,0.06);
+  --shadow-md: 0 4px 16px rgba(26,58,42,0.1);
+  --shadow-lg: 0 8px 32px rgba(26,58,42,0.14);
+
+  /* ── Transitions ── */
+  --ease-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --t-fast:   0.15s;
+  --t-base:   0.22s;
+  --t-slow:   0.4s;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--text);
+  background: var(--offwhite);
+  line-height: 1.6;
+}
